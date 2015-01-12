@@ -12,15 +12,23 @@ La longitud máxima permitida para un FQDN es 255 caracteres (bytes), con una re
 
 # Enumerar servicios de servidores.
 Los principales servicios que ofrecen los servidores pueden ser:
-1.- Servidor de páginas WEB.
-2.- Servidor de Correo (Mail).
-3.- Servidor de Ficheros. 
-4.- servidor de programas y bases de datos.
-5.- Servidor de Impresión.
-6.- Servidor de Seguridad.
-7.- servidor de comunicaciones (fax y correo).
+
+Servidor de páginas WEB.
+
+Servidor de Correo (Mail).
+
+Servidor de Ficheros.
+ 
+servidor de programas y bases de datos.
+
+Servidor de Impresión.
+
+Servidor de Seguridad.
+
+servidor de comunicaciones (fax y correo).
 
 
 # ¿Que es un equipo servidor y un equipo cliente?
 Un equipo servidor es aquel que ejecuta servicios de servidor dentro de una red o grupo de trabajo.
+
 Un equipo cliente es aquel que accede o solicita los servicios de un servidor de red.
