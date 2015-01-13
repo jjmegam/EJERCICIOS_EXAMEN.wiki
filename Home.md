@@ -1,6 +1,7 @@
 
 # ¿Diferencia entre IP pública y privada?
-Una IP pública es una dirección de internet que identifica de forma única a un equipo host dentro de la red internet.
+Una IP pública es una dirección de internet que identifica de forma única a un equipo host dentro de la red internet; no suele ser gratuita.
+Una IP privada es una dirección de interna de un grupo de trabajo o dominio; es gratuita.
 
 # ¿Que es FQDN?
 Un FQDN (sigla en inglés de fully qualified domain name) es un nombre que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo. Por ejemplo, dada la computadora llamada «serv1» y el nombre de dominio «bar.com.», el FQDN será «serv1.bar.com.
