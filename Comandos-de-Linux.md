@@ -8,7 +8,8 @@ En el navegador ponemos la ip del servidor linux ubuntu http://192.168.1.89/hola
 
 y voila.
 
-Otros comandos
+Otros comandos son:
+
 ls
 cd ..
 rmdir
