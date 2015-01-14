@@ -7,3 +7,12 @@ sudo nano hola.html  --> <h1> Hola </h1>   y guardamos salvando el fichero.
 En el navegador ponemos la ip del servidor linux ubuntu http://192.168.1.89/hola.html
 
 y voila.
+
+Otros comandos
+ls
+cd ..
+rmdir
+mkdir
+rm
+ifconfig
+* el ?
