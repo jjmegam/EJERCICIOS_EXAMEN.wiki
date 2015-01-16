@@ -31,5 +31,5 @@ ifconfig  ---------------------> Listar la configuración de RED del host de Lin
 
 Los comodines "*" y el "?" ----> Los comodines "*" y "?" se utilizan para 
 sustituir varios o uno solo caracteres dentro de la cadena de texto que 
-
-identifique un fichero o directorio y suelen usarse mucho para buscar nombres complejos, borrarlos o renombrarlos todos a la vez.
+identifique un fichero o directorio y suelen usarse mucho para buscar 
+nombres complejos, borrarlos o renombrarlos todos a la vez.
