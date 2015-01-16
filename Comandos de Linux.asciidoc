@@ -26,4 +26,4 @@ rmdir  ------------------------> Borrar un directorio. Si el directorio contiene
 mkdir  ------------------------> Crear un directorio hijo dependiente del que nos encontramos.
 rm ----------------------------> Borrar un fichero dentro de una carpeta.
 ifconfig  ---------------------> Listar la configuración de RED del host de Linux.
-Los comodines "*" y el "?" ----> Los comodines "*" y "?" se utilizan para sustituir varios o uno solo caracteres dentro de la cadena de texto que identifique un fichero o directorio y suelen usarse mucho para buscar nombres complejos, borrarlos o renombrarlos todos a la vez.
+Los comodines "*" y el "?" ----> Los comodines "*" y "?" se utilizan para sustituir varios o uno solo caracteres dentro                 de la cadena de texto que identifique un fichero o directorio y suelen usarse mucho para buscar nombres complejos, borrarlos o renombrarlos todos a la vez.
