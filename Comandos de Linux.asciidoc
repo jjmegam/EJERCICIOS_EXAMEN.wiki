@@ -23,7 +23,8 @@ Otros comandos son:
 Clear -------------------------> Limpia la pantalla.
 ls   --------------------------> Listado del contenido de un directorio.
 cd ..  ------------------------> Subir un nivel o regresar al directorio padre.
-rmdir  ------------------------> Borrar un directorio. Si el directorio contiene algo usamos rmdir -r para borrar a su vez el contenido del mismo.
+rmdir  ------------------------> Borrar un directorio. Si el directorio contiene algo usamos rmdir -r para ----
+borrar a su vez el contenido del mismo.
 mkdir  ------------------------> Crear un directorio hijo dependiente del que nos encontramos.
 rm ----------------------------> Borrar un fichero dentro de una carpeta.
 ifconfig  ---------------------> Listar la configuración de RED del host de Linux
